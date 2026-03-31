@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombre": "Café Brasil Santos 500g",
+    "categoria": "Café en granos",
+    "precio": 12500,
+    "descripcion": "Café equilibrado con notas dulces, cuerpo medio y tostado ideal para todos los días.",
+    "imagen": "https://acdn-us.mitiendanube.com/stores/001/261/581/products/cafe-brasil-santos-mistura11-db1f2c39ead65174ca16422502335794-1024-1024.webp"
+  },
+  {
+    "id": 2,
+    "nombre": "Café Colombia Supremo 500g",
+    "categoria": "Café en granos",
+    "precio": 13900,
+    "descripcion": "Perfil aromático intenso, acidez suave y final persistente. Recomendado para filtro o prensa.",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_773281-MLA83731052159_042025-O.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "Blend Espresso 1kg",
+    "categoria": "Café en granos",
+    "precio": 21800,
+    "descripcion": "Mezcla pensada para espresso con crema firme, sabor profundo y notas a cacao.",
+    "imagen": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 4,
+    "nombre": "Café molido suave 250g",
+    "categoria": "Café molido",
+    "precio": 6900,
+    "descripcion": "Molido medio, práctico para cafetera de filtro o italiana. Sabor amable y redondo.",
+    "imagen": "https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 5,
+    "nombre": "Café molido intenso 500g",
+    "categoria": "Café molido",
+    "precio": 11800,
+    "descripcion": "Tueste más marcado para quienes buscan una taza fuerte y con presencia.",
+    "imagen": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 6,
+    "nombre": "Prensa francesa 600 ml",
+    "categoria": "Accesorios",
+    "precio": 24500,
+    "descripcion": "Vidrio resistente con filtro de acero inoxidable. Ideal para preparar 2 o 3 tazas.",
+    "imagen": "https://acdn-us.mitiendanube.com/stores/001/585/833/products/hants-9-8aec47c4638f1455de17556968435550-1024-1024.webp"
+  },
+  {
+    "id": 7,
+    "nombre": "Molinillo manual de acero",
+    "categoria": "Accesorios",
+    "precio": 19800,
+    "descripcion": "Permite regular la molienda y conservar mejor el aroma del café recién molido.",
+    "imagen": "https://images.unsplash.com/photo-1459755486867-b55449bb39ff?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 8,
+    "nombre": "Vaso térmico 350 ml",
+    "categoria": "Accesorios",
+    "precio": 11200,
+    "descripcion": "Mantiene la temperatura por más tiempo y es cómodo para llevar al trabajo o estudio.",
+    "imagen": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 9,
+    "nombre": "Taza cerámica artesanal",
+    "categoria": "Tazas",
+    "precio": 8200,
+    "descripcion": "Taza de diseño simple y terminación mate. Perfecta para sumar estilo a la mesa.",
+    "imagen": "https://images.unsplash.com/photo-1577937927133-66ef06acdf18?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 10,
+    "nombre": "Set de 2 tazas apilables",
+    "categoria": "Tazas",
+    "precio": 14900,
+    "descripcion": "Set compacto y funcional para parejas o para optimizar espacio en la cocina.",
+    "imagen": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+  }
+]

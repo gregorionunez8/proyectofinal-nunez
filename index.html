@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café de Barrio | Simulador Ecommerce</title>
+    <meta name="description" content="Tienda de café y accesorios." />
+    <meta
+      name="keywords"
+      content="ecommerce, javascript, carrito, cafe, simulador, proyecto final"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="contenedor header__contenido">
+        <div>
+          <h1>Café de Barrio</h1>
+          <p class="header__texto">
+            Tienda online de café en granos, molido y accesorios para preparar
+            en casa. Elegí tus productos, armá tu carrito y completá la compra.
+          </p>
+        </div>
+
+        <button
+          class="carrito-boton"
+          id="abrir-carrito"
+          aria-label="Abrir carrito"
+        >
+          🛒 <span>Carrito</span>
+          <span class="carrito-boton__contador" id="contador-carrito">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="contenedor hero__grid">
+          <article class="hero__info tarjeta">
+            <h2>Comprá café de calidad sin moverte de tu casa</h2>
+            <p>
+              Elegí entre distintos tipos de café y accesorios, armá tu pedido a
+              tu gusto y gestioná todo de forma simple. Podés agregar productos,
+              modificar cantidades y finalizar la compra en pocos pasos.
+            </p>
+            <div class="hero__chips">
+              <span>Envíos rápidos</span>
+              <span>Productos seleccionados</span>
+              <span>Compra segura</span>
+              <span>Fácil y práctico</span>
+            </div>
+          </article>
+
+          <article class="hero__resumen tarjeta">
+            <h3>Resumen rápido</h3>
+            <div class="hero__metricas">
+              <div>
+                <p class="etiqueta">Productos</p>
+                <strong id="cantidad-productos">0</strong>
+              </div>
+              <div>
+                <p class="etiqueta">Carrito</p>
+                <strong id="cantidad-unidades">0</strong>
+              </div>
+              <div>
+                <p class="etiqueta">Total</p>
+                <strong id="total-general">$0</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contenedor seccion">
+        <div class="barra-superior">
+          <div>
+            <h2>Catálogo</h2>
+            <p class="subtitulo">Todos nuestros productos.</p>
+          </div>
+
+          <div class="filtros">
+            <input
+              type="search"
+              id="buscador"
+              placeholder="Buscar producto..."
+            />
+            <select id="filtro-categoria">
+              <option value="todos">Todas las categorías</option>
+            </select>
+            <select id="ordenamiento">
+              <option value="default">Ordenar por</option>
+              <option value="menor-mayor">Precio: menor a mayor</option>
+              <option value="mayor-menor">Precio: mayor a menor</option>
+              <option value="nombre">Nombre A-Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="contenedor-productos" class="productos-grid"></div>
+      </section>
+
+      <section class="contenedor seccion seccion-doble">
+        <article class="tarjeta checkout">
+          <div class="checkout__encabezado">
+            <div>
+              <h2>Finalizar compra</h2>
+              <p class="subtitulo">
+                Completá tus datos para terminar el pedido.
+              </p>
+            </div>
+            <button class="boton boton-secundario" id="vaciar-carrito">
+              Vaciar carrito
+            </button>
+          </div>
+
+          <form id="formulario-checkout" class="formulario">
+            <div class="formulario__grupo">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" required />
+            </div>
+
+            <div class="formulario__grupo">
+              <label for="apellido">Apellido</label>
+              <input type="text" id="apellido" name="apellido" required />
+            </div>
+
+            <div class="formulario__grupo formulario__grupo--doble">
+              <div>
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div>
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" required />
+              </div>
+            </div>
+
+            <div class="formulario__grupo formulario__grupo--doble">
+              <div>
+                <label for="entrega">Tipo de entrega</label>
+                <select id="entrega" name="entrega" required>
+                  <option value="">Seleccionar</option>
+                  <option value="retiro">Retiro en el local</option>
+                  <option value="envio">Envío a domicilio</option>
+                </select>
+              </div>
+              <div>
+                <label for="pago">Medio de pago</label>
+                <select id="pago" name="pago" required>
+                  <option value="">Seleccionar</option>
+                  <option value="transferencia">Transferencia</option>
+                  <option value="efectivo">Efectivo</option>
+                  <option value="tarjeta">Tarjeta</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="formulario__grupo">
+              <label for="comentarios">Comentarios del pedido</label>
+              <textarea
+                id="comentarios"
+                name="comentarios"
+                rows="4"
+                placeholder="Ejemplo: café molido fino, sin azúcar, enviar por la tarde..."
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="boton boton-principal"
+              id="boton-comprar"
+            >
+              Confirmar compra
+            </button>
+          </form>
+        </article>
+
+        <aside class="tarjeta historial">
+          <h2>Historial de compras</h2>
+          <div id="historial-compras" class="historial__lista"></div>
+        </aside>
+      </section>
+    </main>
+
+    <aside class="panel-carrito" id="panel-carrito" aria-hidden="true">
+      <div class="panel-carrito__overlay" id="cerrar-carrito-overlay"></div>
+
+      <div class="panel-carrito__contenido">
+        <div class="panel-carrito__header">
+          <div>
+            <h2>Tu carrito</h2>
+            <p class="subtitulo">
+              Podés modificar cantidades o eliminar productos.
+            </p>
+          </div>
+          <button
+            class="cerrar-panel"
+            id="cerrar-carrito"
+            aria-label="Cerrar carrito"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div id="items-carrito" class="items-carrito"></div>
+
+        <div class="panel-carrito__footer">
+          <div class="resumen-total">
+            <p>Total a pagar</p>
+            <strong id="total-carrito">$0</strong>
+          </div>
+          <button class="boton boton-principal boton-ancho" id="ir-a-checkout">
+            Ir al formulario
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <footer class="footer">
+      <div class="contenedor">
+        <p>Proyecto hecho por Gregorio Nuñez.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
